@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شهادة حضور ورشة الأدوات الرقمية</title>
+<meta name="claude:search" content="صفحة لإصدار شهادات حضور ورشة تدريبية: تكتب المعلمة اسمها ورقم سجلها المدني فتظهر لها شهادة حضور رسمية بختم المدرسة وتوقيع المديرة، وتحمّلها PDF أو صورة. تصميم بكتل باستيل وحدود داكنة وظلال صلبة على خلفية داكنة. مولد شهادات، certificate generator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1C1C1C;--ink:#262421;--cream:#F7F4EC;--y:#F0DE97;--lav:#C3BBEA;--peri:#8E95E6;--mint:#AEE0C0;--sal:#E19A8E;--lime:#D9EF9C}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--cream);font:17px/1.6 Tajawal,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 16px 40px}
+.box{border:3px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--ink);color:var(--ink)}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-bottom:22px}
+header .tag{background:var(--y);padding:8px 16px;font-weight:800;font-size:15px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:6px 0 10px;font-weight:900}
+.lead{color:#d9d4c6;margin:0 0 24px;font-size:18px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-bottom:26px}
+.info div{padding:14px 18px;font-weight:800;font-size:19px;line-height:1.35}
+.info small{display:block;font-weight:600;font-size:14px;opacity:.75}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px;align-items:start}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
+form{background:var(--cream);padding:24px}
+form h2{margin:0 0 14px;font-size:26px}
+label{display:block;font-weight:800;margin:14px 0 6px;font-size:18px}
+input{width:100%;font:inherit;font-size:20px;padding:13px 14px;border:3px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+input:focus{outline:3px solid var(--peri);outline-offset:2px}
+.err{color:#a3271a;font-weight:700;font-size:15px;min-height:22px;margin-top:4px}
+button{font:inherit;font-weight:900;font-size:19px;min-height:52px;width:100%;margin-top:12px;border:3px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);cursor:pointer;color:var(--ink);transition:transform .12s,box-shadow .12s}
+button:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+button:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+button:focus-visible{outline:3px solid var(--peri);outline-offset:3px}
+button:disabled{opacity:.5;cursor:not-allowed}
+#go{background:var(--mint)}#pdf{background:var(--y)}#png{background:var(--lav)}
+.dl{display:none}.dl.on{display:block}
+.note{font-size:14px;color:#55504a;margin:14px 0 0}
+.stage{background:var(--peri);padding:18px}
+.stage p{margin:0 0 12px;font-weight:800}
+#view{position:relative;width:100%;aspect-ratio:1123/794;overflow:hidden;border:3px solid var(--ink);border-radius:10px;background:#fff}
+#shot{display:none;width:100%;border:3px solid var(--ink);border-radius:10px;margin-top:14px;-webkit-touch-callout:default;user-select:auto}
+#msg{font-weight:800;margin-top:12px;min-height:24px}
+</style>
+<div class="wrap">
+<header><span class="box tag">الثانوية 76 · الرياض</span><span class="box tag" style="background:var(--sal)">شهادة حضور</span></header>
+<h1>استلمي شهادة حضورك</h1>
+<p class="lead">اكتبي اسمك الثلاثي ورقم سجلك المدني، وستظهر شهادتك فورًا جاهزة للتحميل.</p>
+<div class="info">
+<div class="box" style="background:var(--lime)"><small>الورشة</small>تفعيل الأدوات الرقمية بالتعليم</div>
+<div class="box" style="background:var(--lav)"><small>التاريخ</small>الأربعاء <span dir="ltr">29/6/1448</span>هـ<br>الموافق <span dir="ltr">9/12/2026</span>م</div>
+<div class="box" style="background:var(--y)"><small>المدة</small>ساعتان تدريبيتان</div>
+</div>
+<div class="grid">
+<form id="f" class="box" novalidate>
+<h2>بياناتك</h2>
+<label for="nm">اسم المعلمة</label>
+<input id="nm" autocomplete="name" placeholder="مثال: فاطمة محمد العمري" maxlength="60">
+<div class="err" id="e1"></div>
+<label for="cid">رقم السجل المدني</label>
+<input id="cid" inputmode="numeric" maxlength="10" placeholder="10 أرقام" dir="ltr" style="text-align:right">
+<div class="err" id="e2"></div>
+<button id="go" type="submit">أصدري الشهادة</button>
+<div class="dl" id="dl">
+<button id="pdf" type="button">تحميل الشهادة PDF</button>
+<button id="png" type="button">حفظ الشهادة صورة</button>
+</div>
+<p class="note">لا تُحفظ بياناتك في أي مكان؛ تُستخدم فقط لكتابة الشهادة على جهازك.</p>
+</form>
+<div class="stage box">
+<p>معاينة الشهادة</p>
+<div id="view"></div>
+<div id="msg"></div>
+<img id="shot" alt="صورة الشهادة — اضغطي عليها مطولًا لحفظها">
+</div>
+</div>
+</div>
+
+<!-- certificate (A4 landscape, 1123x794) -->
+<style>
+#cert{position:absolute;top:0;right:0;width:1123px;height:794px;background:#fdfcf8;transform-origin:top right;font-family:Tajawal,sans-serif;color:#3d4a52;direction:rtl;overflow:hidden}
+#cert .band{position:absolute;top:0;left:0;right:0;height:14px;background:linear-gradient(90deg,#4caf78,#3e86b8)}
+#cert .band.b{top:auto;bottom:0}
+#cert .f1{position:absolute;inset:30px;border:2px solid #3e86b8;border-radius:6px}
+#cert .f2{position:absolute;inset:40px;border:1px solid #9cc8b4;border-radius:4px}
+#cert .dots{position:absolute;width:190px;height:120px}
+#cert .rhead{position:absolute;top:66px;right:78px;text-align:center;font-weight:700;font-size:16px;line-height:1.6;color:#4f6470}
+#cert .logo{position:absolute;top:56px;left:76px;width:160px}
+#cert .ttl{position:absolute;top:62px;left:0;right:0;text-align:center;font-family:'Aref Ruqaa',serif;font-size:84px;color:#2f7f9a;line-height:1.15}
+#cert .orn{position:absolute;top:170px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:10px}
+#cert .orn i{display:block;height:2px;width:120px;background:#4caf78}
+#cert .orn b{display:block;width:10px;height:10px;background:#3e86b8;transform:rotate(45deg)}
+#cert .body{position:absolute;top:196px;left:130px;right:130px;text-align:center}
+#cert .l1{font-weight:700;font-size:22px;color:#4f6470;white-space:nowrap}
+#cert .name{font-weight:900;font-size:46px;color:#2a5d86;margin:10px 0 0;line-height:1.3;white-space:nowrap}
+#cert .cid{font-weight:700;font-size:18px;color:#6f8290}
+#cert .rule{width:60%;height:1.5px;background:linear-gradient(90deg,transparent,#4caf78,#3e86b8,transparent);margin:12px auto 12px}
+#cert .l{font-weight:700;font-size:24px;color:#3d4a52;line-height:1.6;white-space:nowrap}
+#cert .l b{color:#2f7f9a;font-weight:900}
+#cert .sign{position:absolute;bottom:70px;right:140px;text-align:center}
+#cert .sign .r{font-weight:800;font-size:22px;color:#2f7f9a}
+#cert .sign .n{font-weight:800;font-size:25px;color:#3d4a52;margin-top:10px}
+#cert .sign img{width:120px;display:block;margin:2px auto 0}
+#cert .stamp{position:absolute;bottom:58px;left:120px;width:200px;transform:rotate(-4deg);opacity:.93}
+</style>
+<script id="assets" type="application/json">{"logo": "logo.png", "stamp": "stamp.png", "sig": "sig.png"}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+{
+const A=JSON.parse(document.getElementById('assets').textContent);
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dotSvg=(flip)=>{let o='';for(let c=0;c<7;c++)for(let r=0;r<3;r++){const x=c*26+10,y=r*26+10+(c*c)*1.2,rad=7-c*.7;o+=`<circle cx="${x}" cy="${y}" r="${rad}" fill="${['#3e86b8','#4097a8','#46a690'][r]}" opacity=".18"/>`}return `<svg class="dots" viewBox="0 0 190 120" style="${flip}">${o}</svg>`};
+$('view').innerHTML=`<div id="cert">
+<div class="band"></div><div class="band b"></div>
+<div class="f1"></div><div class="f2"></div>
+${dotSvg('bottom:52px;left:52px')}${dotSvg('bottom:52px;right:52px;transform:scaleX(-1)')}
+<div class="rhead">المملكة العربية السعودية<br>وزارة التعليم<br>الإدارة العامة للتعليم بمنطقة الرياض<br>الثانوية 76</div>
+<img class="logo" src="${A.logo}" alt="">
+<div class="ttl">شهادة حضور</div>
+<div class="orn"><i></i><b></b><i></i></div>
+<div class="body">
+<div class="l1">تشهد المدرسة الثانوية السادسة والسبعون بأن المعلمة</div>
+<div class="name" id="cn">اسم المعلمة</div>
+<div class="cid" id="cc">رقم السجل المدني: ——————</div>
+<div class="rule"></div>
+<div class="l">قد حضرت ورشة تدريبية بعنوان <b>( تفعيل الأدوات الرقمية بالتعليم )</b></div>
+<div class="l">يوم الأربعاء <span dir="ltr" style="unicode-bidi:isolate">29/6/1448</span>هـ الموافق <span dir="ltr" style="unicode-bidi:isolate">9/12/2026</span>م</div>
+<div class="l">بواقع ( <b>ساعتين</b> ) تدريبيتين</div>
+<div class="l">متمنين لها دوام التوفيق والسداد</div>
+</div>
+<div class="sign"><div class="r">مديرة المدرسة</div><div class="n">جيهان بنا</div><img src="${A.sig}" alt=""></div>
+<img class="stamp" src="${A.stamp}" alt="">
+</div>`;
+const fit=()=>{const c=$('cert');if(c)c.style.transform=`scale(${$('view').clientWidth/1123})`};
+const ro=new ResizeObserver(fit);ro.observe($('view'));fit();
+
+const ar=s=>s.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
+$('cid').addEventListener('input',e=>{e.target.value=ar(e.target.value).replace(/\D/g,'').slice(0,10)});
+let ready=false;
+const fname=()=>'شهادة حضور - '+$('nm').value.trim().replace(/[\\/:*?"<>|]/g,'');
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=$('nm').value.trim().replace(/\s+/g,' '),c=ar($('cid').value.trim());
+ let ok=true;
+ $('e1').textContent='';$('e2').textContent='';
+ if(n.split(' ').length<2||n.length<6){$('e1').textContent='اكتبي الاسم ثنائيًا أو ثلاثيًا على الأقل';ok=false}
+ if(!/^[12]\d{9}$/.test(c)){$('e2').textContent='رقم السجل المدني 10 أرقام ويبدأ بـ 1 أو 2';ok=false}
+ if(!ok)return;
+ $('cn').textContent=n;$('cc').textContent='رقم السجل المدني: '+c;
+ $('dl').classList.add('on');ready=true;
+ build().then(()=>$('pdf').scrollIntoView({behavior:'smooth',block:'center'}));
+});
+async function snap(){
+ try{await document.fonts.ready}catch(e){}
+ const c=$('cert'),t=c.style.transform;c.style.transform='none';
+ try{return await html2canvas(c,{scale:2,backgroundColor:'#fff',width:1123,height:794,windowWidth:1123,logging:false})}
+ finally{c.style.transform=t}
+}
+// resolve the downloads capability early (with a timeout) so clicks can save at once
+const timeout=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]);
+let dlNs=null;
+const dlReady=window.claude?.use?timeout(window.claude.use('downloads'),15000).then(d=>dlNs=d).catch(()=>null):Promise.resolve(null);
+let files=null; // {pdf:Blob,png:Blob,img:dataURL}
+async function build(){
+ files=null;$('pdf').disabled=$('png').disabled=true;
+ $('msg').textContent='جارٍ تجهيز الشهادة…';
+ try{
+  const cv=await snap();
+  const img=cv.toDataURL('image/jpeg',.95);
+  const {jsPDF}=window.jspdf;const p=new jsPDF({orientation:'landscape',unit:'mm',format:'a4'});
+  p.addImage(img,'JPEG',0,0,297,210);
+  const png=await new Promise(r=>cv.toBlob(r,'image/png'));
+  files={pdf:p.output('blob'),png,img:cv.toDataURL('image/png')};
+  $('shot').src=files.img;$('shot').style.display='block';
+  $('pdf').disabled=$('png').disabled=false;
+  $('msg').textContent='شهادتك جاهزة ✓ حمّليها بالزر، أو اضغطي على صورة الشهادة مطولًا واحفظيها';
+ }catch(err){$('msg').textContent='تعذّر تجهيز الشهادة، حدّثي الصفحة وحاولي مرة أخرى'}
+}
+const codes={declined:'تم إلغاء الحفظ',rate_limited:'انتظري لحظة ثم حاولي مرة أخرى',host_unavailable:'التطبيق لا يدعم حفظ الملفات هنا — اضغطي على صورة الشهادة مطولًا واحفظيها، أو افتحي الرابط من المتصفح'};
+function anchor(blob,name){
+ const u=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=u;a.download=name;a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(u),60000);
+}
+async function run(kind){
+ if(!files)return;
+ const name=fname()+'.'+kind,blob=files[kind];
+ if(window.claude?.use){
+  const d=dlNs||await dlReady;
+  if(d){
+   try{await d.save({filename:name,data:blob});$('msg').textContent='تم حفظ الشهادة ✓';}
+   catch(err){$('msg').textContent=codes[err?.code]||'لم يكتمل التحميل هنا — اضغطي على صورة الشهادة مطولًا واحفظيها';}
+  }else $('msg').textContent='التحميل غير متاح في هذا العرض — اضغطي على صورة الشهادة مطولًا ثم «حفظ الصورة»';
+  $('shot').scrollIntoView({behavior:'smooth',block:'center'});
+  return;
+ }
+ let framed=true;try{framed=window.self!==window.top}catch(e){}
+ if(framed){$('msg').textContent='التحميل المباشر غير متاح في هذه المعاينة — اضغطي على صورة الشهادة بالأسفل مطولًا ثم «حفظ في الصور»';$('shot').scrollIntoView({behavior:'smooth',block:'center'});return}
+ try{anchor(blob,name);$('msg').textContent='إذا لم يبدأ التحميل: اضغطي على صورة الشهادة بالأسفل مطولًا ثم «حفظ الصورة»';$('shot').scrollIntoView({behavior:'smooth',block:'center'});}
+ catch(err){$('msg').textContent='اضغطي على صورة الشهادة مطولًا واحفظيها';}
+}
+$('pdf').addEventListener('click',()=>run('pdf'));
+$('png').addEventListener('click',()=>run('png'));
+}
+</script>
+</body>
+</html>
